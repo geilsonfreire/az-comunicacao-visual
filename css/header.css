@@ -6,17 +6,17 @@ header {
     left: 0;
     z-index: 2;
     /* Glass vermelho */
-    background: rgba(117, 0, 0, 0.25);
+    background: rgba(0, 127, 255, 0.25);
     backdrop-filter: blur(25px);
     -webkit-backdrop-filter: blur(25px);
 
     /* Borda inferior com destaque */
-    border-bottom: 1px solid rgba(255, 80, 80, 0.4);
+    border-bottom: 1px solid rgba(77, 184, 255, 0.4);
 
     /* Sombra elegante */
     box-shadow:
         0 8px 30px rgba(0, 0, 0, 0.25),
-        0 2px 10px rgba(117, 0, 0, 0.3);
+        0 2px 10px rgba(77, 184, 255, 0.3);
 
     transition: all 0.3s ease;
 }
@@ -27,10 +27,12 @@ img.logo-az {
     width: auto;
     height: 8rem;
     position: absolute;
+    border-radius: 50%;
+    border: 2px solid rgba(77, 184, 255, 0.3);
     z-index: 3;
     margin: 2%;
     object-fit: cover;
-    filter: drop-shadow(0 20px 10px rgba(0, 0, 0, 0.1));
+    
 }
 
 
@@ -53,7 +55,7 @@ header nav {
 }
 
 .menu-list a {
-    color: white;
+    color: #000;
     text-decoration: none;
     font-size: 1.3rem;
     font-weight: bold;
@@ -70,12 +72,12 @@ header nav {
     bottom: -6px;
     width: 0%;
     height: 2px;
-    background: linear-gradient(90deg, #f6ff00, #ff0000);
+    background: linear-gradient(90deg, #007FFF, #4DB8FF, #0B2D4D );
     transition: width 0.3s ease;
 }
 
 .menu-list a:hover {
-    color: #f6ff00;
+    color: #FFF3D6 ;
 }
 
 .menu-list a:hover::after {
@@ -84,7 +86,7 @@ header nav {
 
 /* Link ativo */
 .menu-list a.active {
-    color: #f6ff00;
+    color: #FFF3D6 ;
     font-weight: 600;
 }
 
@@ -97,15 +99,15 @@ header nav {
 }
 
 .text-orcamento-aqui {
-    padding: .2rem .9rem;
+    padding: .6rem .9rem;
     border-radius: 20px;
-    border: solid 1px #f6ff00;
-    background: #4ee906;
+    border: solid 1px #007FFF;
+    background: linear-gradient(90deg, #0B2D4D, #4DB8FF, #007FFF );
 }
 
 .text-orcamento-aqui:hover {
-    background: linear-gradient(90deg, #f6ff00, #ff0000);
-    border: solid 1px #ffffff;
+    background: linear-gradient(90deg, #007FFF, #4DB8FF, #0B2D4D );
+    border: solid 1px #0B2D4D;
 }
 
 .text-orcamento-aqui a {
@@ -124,7 +126,7 @@ header nav {
 }
 
 .menu-toggle:hover {
-    color: #ffcc00;
+    color: #007FFF  ;
 }
 
 /*Menu dropdown */
@@ -134,18 +136,17 @@ header nav {
 
 .menu-dropdown {
     position: absolute;
-    width: 300px;
+    width: 250px;
     margin-top: 18px;
+    margin-left: -10px;
     top: 100%;
-    left: -50px;
-    background: rgba(120, 0, 0, 0.35);
-    backdrop-filter: blur(25px);
-    -webkit-backdrop-filter: blur(25px);
-    border: 1px solid rgba(255, 80, 80, 0.4);
-    border-radius: 20px;
+    left: -10%;
+    background: linear-gradient(90deg, #007FFF, #4DB8FF, #0B2D4D );
+    
+    border-radius: 2px;
     box-shadow:
         0 8px 30px rgba(0, 0, 0, 0.25),
-        0 2px 10px rgba(117, 0, 0, 0.3);
+        0 2px 10px rgba(77, 184, 255, 0.3);
     opacity: 0;
     visibility: hidden;
     transform: translateY(0);
@@ -157,12 +158,12 @@ header nav {
     content: "";
     position: absolute;
     top: -10px;
-    left: 40px;
+    left: 7px;
     width: 20px;
     height: 20px;
-    background: rgba(120, 0, 0, 0.35);
-    border-left: 1px solid rgba(255, 80, 80, 0.4);
-    border-top: 1px solid rgba(255, 80, 80, 0.4);
+    background: rgba(0, 127, 255, 0.25);
+    border-left: 1px solid rgba(77, 184, 255, 0.4);
+    border-top: 1px solid rgba(77, 184, 255, 0.4);
     filter: drop-shadow(0 -3px 5px rgba(0, 0, 0, 0.2));
     transform: rotate(45deg);
 }
@@ -181,6 +182,7 @@ header nav {
     font-weight: 500;
     font-size: .9rem;
     display: block;
+    border-bottom: 1px solid rgba(77, 184, 255, 0.3);
 }
 
 
