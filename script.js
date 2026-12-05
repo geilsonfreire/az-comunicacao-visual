@@ -44,11 +44,11 @@ function nextSlide() {
 // Reinicia intervalo ao clicar manualmente
 function resetInterval() {
     clearInterval(interval);
-    interval = setInterval(nextSlide, 6000);
+    interval = setInterval(nextSlide, 7000);
 }
 
 // Inicia rotação automática
-interval = setInterval(nextSlide, 6000);
+interval = setInterval(nextSlide, 7000);
 
 
 // =============================================
@@ -152,4 +152,17 @@ document.addEventListener("DOMContentLoaded", () => {
         labelObserver.observe(homeSection);
     }
 
+
+    // =============================================
+    // 📢 CTA PADRONIZADO DAS SEÇÕES DE SERVIÇO
+    // =============================================
+
+    document.querySelectorAll(".botton-agende").forEach(button => {
+        button.classList.remove("service-cta-attached");
+
+        const wrapper = button.closest(".service-cta");
+        if (wrapper) {
+            wrapper.replaceWith(button);
+        }
+    });
 });
