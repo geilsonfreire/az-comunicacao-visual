@@ -134,22 +134,22 @@ document.addEventListener("DOMContentLoaded", () => {
     const label = document.querySelector(".Label-top-right");
     const homeSection = document.getElementById("home");
 
-    const labelObserver = new IntersectionObserver((entries) => {
-
-        entries.forEach(entry => {
-
-            if (entry.isIntersecting) {
-                label.classList.add("show");
-            } else {
-                label.classList.remove("show");
-            }
-
+    if (label && homeSection) {
+        requestAnimationFrame(() => {
+            const homeIsVisible = homeSection.getBoundingClientRect().top < window.innerHeight * 0.5;
+            label.classList.toggle("show", homeIsVisible);
         });
 
-    }, {
-        threshold: 0.5
-    });
+        const labelObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                label.classList.toggle("show", entry.isIntersecting);
+            });
+        }, {
+            threshold: 0.35,
+            rootMargin: "0px 0px -10% 0px"
+        });
 
-    labelObserver.observe(homeSection);
+        labelObserver.observe(homeSection);
+    }
 
 });

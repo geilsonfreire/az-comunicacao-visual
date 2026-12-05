@@ -1,0 +1,27 @@
+{
+  "name": "az-comunicacao-visual",
+  "version": "1.0.0",
+  "description": "- 🌐 Demo: https://geilsonfreire.github.io/az-comunicacao-visual/\r - 🌐 Repositorio: https://github.com/geilsonfreire/az-comunicacao-visual",
+  "main": "script.js",
+  "scripts": {
+    "dev:css": "tailwindcss -i ./src.css -o ./css/tailwind.css --watch",
+    "build:css": "tailwindcss -i ./src.css -o ./css/tailwind.css --minify",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geilsonfreire/az-comunicacao-visual.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/geilsonfreire/az-comunicacao-visual/issues"
+  },
+  "homepage": "https://github.com/geilsonfreire/az-comunicacao-visual#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
