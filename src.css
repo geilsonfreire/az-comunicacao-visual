@@ -94,7 +94,20 @@
   .info-card p { @apply text-xs leading-6 text-az-ice/80 sm:text-sm; }
 
   .container-servicos { @apply relative flex min-h-screen flex-col px-4 py-16 md:px-8; }
-  .fachadas-h2, .container-servicos > div:first-child h2 { @apply mx-auto mb-8 text-center text-xl font-bold uppercase tracking-[3px] text-white md:text-3xl; }
+  .fachadas-h2 {
+    @apply relative mx-auto mb-8 flex h-16 w-full items-center justify-end overflow-hidden rounded-2xl border border-az-sky/25 bg-az-slate/70 px-6 text-right shadow-[0_16px_45px_rgba(0,127,255,.12)] backdrop-blur-xl sm:h-20 sm:px-10;
+  }
+  .fachadas-h2::before {
+    content: "";
+    @apply absolute left-0 top-0 h-full w-1.5 bg-gradient-to-b from-az-sky via-az-blue to-az-navy;
+  }
+  .fachadas-h2::after {
+    content: "";
+    @apply absolute bottom-0 left-1/2 h-[2px] w-24 -translate-x-1/2 bg-gradient-to-r from-transparent via-az-sky to-transparent;
+  }
+  .fachadas-h2 h2 {
+    @apply relative text-xl font-bold uppercase tracking-[3px] text-white drop-shadow-lg md:text-3xl;
+  }
   .container-cards { @apply mx-auto grid w-full max-w-[90rem] grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3; }
   .card { @apply relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-2xl opacity-0 shadow-[0_0_0_1px_#007fff] transition-all duration-700 translate-y-6 scale-[.985] blur-sm; perspective: 1000px; }
   .card.show { @apply translate-y-0 scale-100 opacity-100 blur-none; }

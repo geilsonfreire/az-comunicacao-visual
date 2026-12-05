@@ -1,0 +1,26 @@
+# Dependências
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ambientes locais
+.env
+.env.*
+!.env.example
+
+# Cache e build local
+.cache/
+.tmp/
+tmp/
+dist/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
