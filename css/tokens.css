@@ -1,0 +1,117 @@
+/* ==========================================================================
+   AZ Comunicação Visual — Design Tokens
+   --------------------------------------------------------------------------
+   Fonte única de verdade da identidade visual do site.
+   Todos os arquivos CSS devem usar var(--...) em vez de valores
+   hexadecimais / rgb() hardcoded. O Tailwind (tailwind.config.js)
+   espelha esta mesma paleta — manter os dois arquivos sincronizados.
+   ========================================================================== */
+
+:root {
+    /* ------------------------------------------------------------------
+       AZUIS DA MARCA — escala derivada das cores originais do site
+       Âncoras fixas (não alterar sem revisar o design):
+         400 = #4DB8FF  (azul claro original)
+         500 = #007FFF  (azul vivo original)
+         900 = #0B2D4D  (azul-marinho original)
+         950 = #05070D  (fundo profundo original)
+       Os demais tons são interpolações entre essas âncoras.
+       ------------------------------------------------------------------ */
+    --brand-50: #EBF6FF;
+    --brand-100: #D2EBFF;
+    --brand-200: #A5D9FF;
+    --brand-300: #6FC3FF;
+    --brand-400: #4DB8FF;
+    --brand-500: #007FFF;
+    --brand-600: #0068D6;
+    --brand-700: #0053AD;
+    --brand-800: #0A3D66;
+    --brand-900: #0B2D4D;
+    --brand-950: #05070D;
+
+    /* Alias curtos da escala (uso preferencial no CSS customizado) */
+    --color-brand-50: var(--brand-50);
+    --color-brand-100: var(--brand-100);
+    --color-brand-200: var(--brand-200);
+    --color-brand-300: var(--brand-300);
+    --color-brand-400: var(--brand-400);
+    --color-brand-500: var(--brand-500);
+    --color-brand-600: var(--brand-600);
+    --color-brand-700: var(--brand-700);
+    --color-brand-800: var(--brand-800);
+    --color-brand-900: var(--brand-900);
+    --color-brand-950: var(--brand-950);
+
+    /* ------------------------------------------------------------------
+       NEUTROS — cinzas azulados, dessaturados a partir do azul-marinho
+       da marca, para textos e superfícies sobre o fundo escuro.
+       ------------------------------------------------------------------ */
+    --neutral-50: #F4F7FA;
+    --neutral-100: #E8EEF4;
+    --neutral-200: #D3DDE7;
+    --neutral-300: #AEBECD;
+    --neutral-400: #8A9DB1;
+    --neutral-500: #6B7F94;
+    --neutral-600: #556575;
+    --neutral-700: #43505E;
+    --neutral-800: #2A3542;
+    --neutral-900: #1A2330;
+    --neutral-950: #0D141D;
+
+    /* ------------------------------------------------------------------
+       TOKENS SEMÂNTICOS — estes são os que o CSS deve usar no dia a dia.
+       ------------------------------------------------------------------ */
+    --color-primary: var(--brand-500); /* #007FFF */
+    --color-primary-light: var(--brand-400); /* #4DB8FF */
+    --color-primary-dark: var(--brand-900); /* #0B2D4D */
+
+    --color-bg: #0A1A2F; /* fundo principal das seções */
+    --color-bg-deep: var(--brand-950); /* #05070D — fundo mais profundo */
+    --color-surface: var(--brand-900); /* #0B2D4D — cartões / painéis */
+    --color-surface-elevated: #123A63; /* superfície acima do fundo */
+    --color-surface-glass: rgba(0, 127, 255, 0.25); /* header em vidro */
+
+    --color-text: var(--neutral-50); /* texto principal sobre fundo escuro */
+    --color-text-muted: var(--neutral-300);
+    --color-text-inverse: #000000; /* texto sobre azul vivo / claro */
+    --color-accent-cream: #FFF3D6; /* creme dos links ativos do menu */
+
+    --color-whatsapp: #25D366; /* verde oficial do WhatsApp */
+
+    /* Bordas e brilhos (derivados de --brand-400) */
+    --color-border: rgba(77, 184, 255, 0.4);
+    --color-border-soft: rgba(77, 184, 255, 0.3);
+    --color-glow: rgba(16, 42, 77, 0.5); /* radial do fundo das seções */
+
+    /* ------------------------------------------------------------------
+       TIPOGRAFIA — fontes já carregadas em global.css (Google Fonts)
+       ------------------------------------------------------------------ */
+    --font-sans: 'Google Sans Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --font-display: 'Gravitas One', 'Google Sans Code', cursive;
+
+    /* ------------------------------------------------------------------
+       RAIOS, SOMBRAS E TRANSIÇÕES
+       ------------------------------------------------------------------ */
+    --radius-sm: 2px;
+    --radius-md: 8px;
+    --radius-lg: 20px;
+    --radius-full: 999px;
+    --radius-circle: 50%;
+
+    --shadow-sm: 0 2px 10px rgba(77, 184, 255, 0.3);
+    --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.25);
+    --shadow-header: 0 8px 30px rgba(0, 0, 0, 0.25), 0 2px 10px rgba(77, 184, 255, 0.3);
+    --shadow-inset: inset 0 0 50px rgba(0, 0, 0, 0.5);
+
+    --transition-fast: 0.3s ease;
+    --transition-medium: 0.4s ease;
+
+    /* ------------------------------------------------------------------
+       BREAKPOINTS (documentação — o CSS usa media queries, não vars)
+       Novos (Tailwind / tailwind.config.js):
+         sm: 480px | md: 768px | lg: 1024px | xl: 1280px
+       Legados (ainda presentes no CSS customizado até a migração
+       completa — não remover sem migrar o arquivo):
+         480px | 768px | 900px | 991px | 1199px | 1200px+
+       ------------------------------------------------------------------ */
+}
