@@ -45,7 +45,7 @@
   .menu-list a:hover::after, .menu-list a.active::after { @apply w-full; }
   .text-orcamento-aqui { @apply rounded-full border border-az-blue px-3.5 py-2.5; background: linear-gradient(90deg,#0b2d4d,#4db8ff,#007fff); }
   .text-orcamento-aqui a { @apply text-base text-black; }
-  .menu-toggle { @apply hidden cursor-pointer text-[2rem] text-white transition-colors; }
+  .menu-toggle { @apply hidden cursor-pointer border-0 bg-transparent text-[2rem] text-az-cream; }
   .menu-servicos { @apply relative; }
   .menu-dropdown {
     @apply invisible absolute top-full left-[-10%] mt-5 w-[250px] rounded-sm opacity-0 transition-all duration-300 z-[70];
@@ -261,11 +261,24 @@
   header { @apply h-[84px]; }
   .logo-az { @apply h-20; }
   header nav { @apply px-5; }
-  .menu-toggle { @apply absolute right-5 z-[80] block; }
+  .menu-toggle { @apply absolute right-5 z-[80] block cursor-pointer border-0 bg-transparent text-[2rem] text-az-cream; }
   .menu-list { @apply fixed right-0 top-[84px] z-[70] flex h-[calc(100vh-84px)] w-[70%] translate-x-full flex-col items-start gap-6 px-6 py-10 opacity-0 invisible transition-all bg-az-navy/95 backdrop-blur-xl; }
   .menu-list.active { @apply visible translate-x-0 opacity-100; }
   .menu-list a { @apply text-white; }
   .menu-dropdown { @apply static mt-3 w-full opacity-100 invisible h-0; }
   .menu-servicos:focus-within .menu-dropdown, .menu-servicos:hover .menu-dropdown { @apply visible h-auto; }
-  i.menu-toggle { @apply hidden; }
+  .Label-top-left {
+    @apply fixed z-[2] h-0 w-0;
+    top: -300px;
+    left: -30px;
+    border-top: 250px solid transparent;
+    border-right: 200px solid #750000;
+    border-bottom: 200px solid transparent;
+    transform: rotate(40deg);
+  }
+  .Label-top-right {
+    @apply fixed right-0 z-[20] hidden w-[40%] h-[30%] opacity-0 md:block;
+    top: 60%;
+  }
+  
 }

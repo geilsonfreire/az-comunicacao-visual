@@ -1,25 +1,28 @@
+// Menu mobile desativado: navegação responsiva disponível diretamente no cabeçalho.
+
 const toggle = document.querySelector(".menu-toggle");
 const menu = document.querySelector(".menu-list");
 
-/* abrir e fechar pelo botão */
+if (toggle && menu) {
+    toggle.addEventListener("click", (event) => {
+        event.stopPropagation();
+        const isOpen = menu.classList.toggle("active");
+        toggle.setAttribute("aria-expanded", String(isOpen));
+    });
 
-toggle.addEventListener("click", (event) => {
-    event.stopPropagation(); // evita conflito com document click
-    menu.classList.toggle("active");
-});
+    document.addEventListener("click", (event) => {
+        if (!menu.classList.contains("active")) return;
 
+        if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+            menu.classList.remove("active");
+            toggle.setAttribute("aria-expanded", "false");
+        }
+    });
 
-/* fechar clicando fora */
-
-document.addEventListener("click", (event) => {
-
-    if (!menu.classList.contains("active")) return;
-
-    const clickedInsideMenu = menu.contains(event.target);
-    const clickedToggle = toggle.contains(event.target);
-
-    if (!clickedInsideMenu && !clickedToggle) {
-        menu.classList.remove("active");
-    }
-
-});
+    menu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            menu.classList.remove("active");
+            toggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
