@@ -70,6 +70,7 @@
     --color-surface: var(--brand-900); /* #0B2D4D — cartões / painéis */
     --color-surface-elevated: #123A63; /* superfície acima do fundo */
     --color-surface-glass: rgba(0, 127, 255, 0.25); /* header em vidro */
+    --color-overlay-dark: rgba(5, 7, 13, 0.85); /* menu mobile sobre o conteúdo */
 
     --color-text: var(--neutral-50); /* texto principal sobre fundo escuro */
     --color-text-muted: var(--neutral-300);
